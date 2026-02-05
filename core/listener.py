@@ -4,7 +4,7 @@ import numpy as np
 
 recognizer = sr.Recognizer()
 
-def listen(timeout: int = 5) -> str | None:
+def listen(timeout: int = 3) -> str | None:
     """
     Listens to microphone and returns recognized text.
     Returns None if nothing is understood.
